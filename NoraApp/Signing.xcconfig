@@ -1,0 +1,4 @@
+// Neutral defaults suitable for the iOS Simulator. Override these in Signing.local.xcconfig.
+POCKETLY_BUNDLE_ID = org.example.Pocketly
+POCKETLY_APP_GROUP = group.$(POCKETLY_BUNDLE_ID)
+#include? "Signing.local.xcconfig"

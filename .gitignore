@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Swift / SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.cer
+*.mobileprovision
+
+# Logs / dumps / temporary sensitive data
+*.log
+logs/
+dumps/
+*.dump
+*.sql
+*.sqlite-shm
+*.sqlite-wal
+
+# Archives / temporary
+*.zip
+*.tar
+*.tar.gz
+tmp/
+temp/
+
+# Do not commit local financial exports
+exports/
+*.csv
+*.xlsx
+*.pdf
+
+# Local-only signing and per-checkout identifiers
+NoraApp/Signing.local.xcconfig
